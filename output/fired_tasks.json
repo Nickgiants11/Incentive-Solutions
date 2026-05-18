@@ -390,5 +390,111 @@
     "domain": "lafayette.boardwalksuites.com",
     "task_id": "mcp-task_0tf8vnvEVy8wRxBurW2",
     "outcome": "no_company"
+  },
+  {
+    "domain": "keaauplace.com",
+    "task_id": "mcp-task_0tf8vq9JqZRZBS8hSGX",
+    "outcome": "no_company"
+  },
+  {
+    "domain": "katahdininnandsuites.com",
+    "task_id": "mcp-task_0tf8vq8nzge9orBPd9q",
+    "outcome": "no_contacts"
+  },
+  {
+    "domain": "hotelterracemillinocket.us",
+    "task_id": "mcp-task_0tf8vq9yYtMN9DCo2wU",
+    "outcome": "no_company"
+  },
+  {
+    "domain": "neoc.com",
+    "task_id": "mcp-task_0tf8vqdP9ttQrTBTXgF",
+    "outcome": "good",
+    "contact_count": 3
+  },
+  {
+    "domain": "baxterparkinn.com",
+    "task_id": "mcp-task_0tf8vqeYWYZa3oVVhSy",
+    "outcome": "no_company"
+  },
+  {
+    "domain": "5lakeslodge.com",
+    "task_id": "mcp-task_0tf8vqh5oxMH2mQngYK",
+    "outcome": "no_contacts"
+  },
+  {
+    "domain": "appalachiantrailhostel.com",
+    "task_id": "mcp-task_0tf8vqiCz2aSamopdiy",
+    "outcome": "no_company"
+  },
+  {
+    "domain": "wildernessedgecampground.com",
+    "task_id": "mcp-task_0tf8vqmkZUxmMbyyJBp",
+    "outcome": "no_contacts"
+  },
+  {
+    "domain": "pearlriverresort.com",
+    "task_id": "mcp-task_0tf8vqpM4tftsrv9Xcf",
+    "outcome": "good",
+    "contact_count": 5
+  },
+  {
+    "domain": "mapleterraceinn.com",
+    "task_id": "mcp-task_0tf8vqrf6dCZMoXfMci",
+    "outcome": "no_contacts"
+  },
+  {
+    "domain": "delamar.com",
+    "task_id": "mcp-task_0tf8vqtrexsX8tbGTMU",
+    "outcome": "good",
+    "contact_count": 16
+  },
+  {
+    "domain": "dhotelspa.com",
+    "task_id": "mcp-task_0tf8vsaSh32tW8qwxoa",
+    "outcome": "no_company"
+  },
+  {
+    "domain": "leopalaceresortguam.com",
+    "task_id": "mcp-task_0tf8vs9ThRZjEosrYCo",
+    "outcome": "no_contacts"
+  },
+  {
+    "domain": "rihga-guam.com",
+    "task_id": "mcp-task_0tf8vsdBz2KxGFy5XB2",
+    "outcome": "no_contacts"
+  },
+  {
+    "domain": "oceanvillaguam.com",
+    "task_id": "mcp-task_0tf8vsdVVG7VdtAVRWH",
+    "outcome": "no_company"
+  },
+  {
+    "domain": "picresorts.com",
+    "task_id": "mcp-task_0tf8vshrZubyoSvU8Bw",
+    "outcome": "good",
+    "contact_count": 1
+  },
+  {
+    "domain": "abtower.com",
+    "task_id": "mcp-task_0tf8vsjQHUvKtM4PcHr",
+    "outcome": "no_company"
+  },
+  {
+    "domain": "nikkoguam.com",
+    "task_id": "mcp-task_0tf8vsmgKNFxFxAYBje",
+    "outcome": "good",
+    "contact_count": 3
+  },
+  {
+    "domain": "royalorchidguam.com",
+    "task_id": "mcp-task_0tf8vsoeob4TkVkCrVv",
+    "outcome": "good",
+    "contact_count": 2
+  },
+  {
+    "domain": "bayviewhotelguam.com",
+    "task_id": "mcp-task_0tf8vsqFXz6mZ6Z9jMQ",
+    "outcome": "wrong_company_pollution"
   }
 ]
