@@ -1,0 +1,56 @@
+{
+  "session_notes": "Pylon-MCP enrichment of 2,010-hotel list. Task IDs persist server-side; can be polled via get-task-context from a future session.",
+  "batches": [
+    {
+      "batch_id": 1,
+      "fired_at": "2026-05-18T17:18Z",
+      "tasks": [
+        {"business_id": "0x51325b3813a4294f:0x763f7fefa1b26a51", "domain": "fairbanksinn.net", "task_id": "mcp-task_0tf8ucjn7nM9Y6iKkZQ", "outcome": "no_contacts"},
+        {"business_id": "0x51325b175649b1a9:0xccbf865fb4067860", "domain": "extendedstayamerica.com", "task_id": "mcp-task_0tf8ucoyYowgddzqoXA", "outcome": "chain_corporate_pollution"},
+        {"business_id": "0x89b7ba8737cdc2a5:0xbe52c6329d110f58", "domain": "mgmnationalharbor.mgmresorts.com", "task_id": "mcp-task_0tf8ucodYzoQRVDT2Kf", "outcome": "chain_corporate_pollution"},
+        {"business_id": "0x89b7e3e744d116a9:0xa87434c1ecc1bc43", "domain": "livech.com", "task_id": "mcp-task_0tf8ucsXF7x4cAXYsYJ", "outcome": "no_contacts"},
+        {"business_id": "0x89c803467ab40cd3:0x309ef8bac75a365e", "domain": "caesars.com", "task_id": "mcp-task_0tf8ucsFgE6uo4nyYcN", "outcome": "chain_corporate_pollution"},
+        {"business_id": "0x89c7b864d10cbab9:0xb01e4bb57d7c6733", "domain": "hollywoodcasinoperryville.com", "task_id": "mcp-task_0tf8ucwX4mozhwgxfwB", "outcome": "no_contacts"},
+        {"business_id": "0x872c541d1e25a625:0x79ae5b044acb048d", "domain": "zanegreyrv.com", "task_id": "mcp-task_0tf8ucyigUgaNFPNEGX", "outcome": "no_contacts"},
+        {"business_id": "0x862510d433295989:0x5e1b535646000a29", "domain": "paragoncasinoresort.com", "task_id": "mcp-task_0tf8ud14hXkwPtvDwk6", "outcome": "good", "contact_count": 7},
+        {"business_id": "0x87c33fbd7820636b:0x929b20863a182387", "domain": "caesars.com", "task_id": "DUPLICATE_SKIPPED", "outcome": "dup_of_horseshoe_baltimore"},
+        {"business_id": "0x89c83e4a7c01cee7:0x72b7d74e7dc06dac", "domain": "adamah.org", "task_id": "mcp-task_0tf8ud5bgMewB7gZWSW", "outcome": "good", "contact_count": 5}
+      ]
+    },
+    {
+      "batch_id": 2,
+      "fired_at": "2026-05-18T17:21Z",
+      "tasks": [
+        {"domain": "wellspringmanor.com", "task_id": "mcp-task_0tf8uhyp6eYiDAFoPcA", "outcome": "no_contacts"},
+        {"domain": "hilohawaiian.com", "task_id": "mcp-task_0tf8ui2X3sDATVjYBrz", "outcome": "no_company"},
+        {"domain": "207wellness.org", "task_id": "mcp-task_0tf8ui4X2YUoRcEEec6", "outcome": "no_company"},
+        {"domain": "cliffcastlecasinohotel.com", "task_id": "mcp-task_0tf8ui7GbcP3PpdPKvk", "outcome": "no_contacts"},
+        {"domain": "talkingstickresort.com", "task_id": "mcp-task_0tf8ui9j7d3irNbJnpx", "outcome": "good", "contact_count": 9},
+        {"domain": "twinarrows.com", "task_id": "mcp-task_0tf8uibsaN9k8sFAeYw", "outcome": "no_contacts"},
+        {"domain": "wekopacasinoresort.com", "task_id": "mcp-task_0tf8uid7jGCGpXVyu3i", "outcome": "good", "contact_count": 6},
+        {"domain": "mazatzalcasino.com", "task_id": "mcp-task_0tf8uigdeAJDZcZSUx4", "outcome": "no_contacts"},
+        {"domain": "peacockplacebnb.com", "task_id": "mcp-task_0tf8uiiFa5ZGECVJb5P", "outcome": "no_company"},
+        {"domain": "sunriseinnga.com", "task_id": "mcp-task_0tf8uikK8k6d3MJZ2oP", "outcome": "no_company"},
+        {"domain": "shelbymotorlodge.com", "task_id": "mcp-task_0tf8uimoKw4RvmrUh98", "outcome": "no_company"},
+        {"domain": "copperwellretreat.com", "task_id": "mcp-task_0tf8uio4ESCbQHW99vs", "outcome": "good", "contact_count": 1},
+        {"domain": "royalkona.com", "task_id": "mcp-task_0tf8uir5NCmTnX8YDC2", "outcome": "good", "contact_count": 1},
+        {"domain": "waikoloabeachresort.com", "task_id": "mcp-task_0tf8uitxfh2Zdnc9E5V", "outcome": "no_contacts"},
+        {"domain": "hamakuahotel.com", "task_id": "mcp-task_0tf8uit8GfpNbuM5M2U", "outcome": "no_company"}
+      ]
+    }
+  ],
+  "totals": {
+    "calls_fired": 25,
+    "with_contacts": 6,
+    "no_contacts_or_no_company": 13,
+    "chain_corporate_pollution": 3,
+    "duplicates": 1,
+    "hit_rate_percent": 24
+  },
+  "remaining_pending": 760,
+  "extrapolated": {
+    "calls_to_finish": 760,
+    "expected_good_results": 200,
+    "expected_session_count": "many (each session can process roughly 50-100 calls before context fills)"
+  }
+}
