@@ -122,7 +122,8 @@
     "name": "Love's Travel Stop",
     "domain": "loves.com",
     "website": "https://www.loves.com/locations/710",
-    "status": "pending"
+    "status": "skip_chain_corp",
+    "reason": "Extended chain skip - loves.com"
   },
   {
     "business_id": "0x4cafb3487a7d9cd7:0xff15c0bb04f4917b",
@@ -240,7 +241,8 @@
     "name": "WoodSpring Suites Des Moines Pleasant Hill",
     "domain": "woodspring.com",
     "website": "https://www.woodspring.com/extended-stay-hotels/locations/iowa/des-moines/woodspring-suites-des-moines-pleasant-hill?mc=llgoxxpx",
-    "status": "pending"
+    "status": "skip_chain_corp",
+    "reason": "Extended chain skip - woodspring.com"
   },
   {
     "business_id": "0x87ee9e20decb74af:0xa2c410687a8ac783",
@@ -367,7 +369,8 @@
     "name": "Classic Motel",
     "domain": "classicmotelgeorgetownde.weebly.com",
     "website": "http://classicmotelgeorgetownde.weebly.com/",
-    "status": "pending"
+    "status": "skip_govt_or_builder",
+    "reason": "Govt/non-profit/website-builder domain: classicmotelgeorgetownde.weebly.com"
   },
   {
     "business_id": "0x89b8bf0d90d66e39:0xf314f3ac2b766f0f",
@@ -434,7 +437,8 @@
     "name": "Bally's Dover Casino Resort",
     "domain": "casinos.ballys.com",
     "website": "https://casinos.ballys.com/dover/",
-    "status": "pending"
+    "status": "skip_chain_corp",
+    "reason": "Extended chain skip - casinos.ballys.com"
   },
   {
     "business_id": "0x871347f85c9a3839:0xae68265615a1dd32",
@@ -495,7 +499,8 @@
     "name": "Seminole Hard Rock Hotel & Casino Tampa",
     "domain": "casino.hardrock.com",
     "website": "https://casino.hardrock.com/tampa?utm_campaign=shrss_casino_hard-rock-hotel-and-casino-tampa_websitelisting&utm_medium=referral&utm_source=gmb",
-    "status": "pending"
+    "status": "skip_chain_corp",
+    "reason": "Extended chain skip - casino.hardrock.com"
   },
   {
     "business_id": "0x88dc13cf6c5219cf:0x9f95535c399a0fe",
@@ -683,14 +688,16 @@
     "name": "Lake Reedy Lodging, LLC",
     "domain": "lakereedylodging.homestead.com",
     "website": "http://lakereedylodging.homestead.com/",
-    "status": "pending"
+    "status": "skip_govt_or_builder",
+    "reason": "Govt/non-profit/website-builder domain: lakereedylodging.homestead.com"
   },
   {
     "business_id": "0x88dd079461d5af35:0x7f489568caefc87b",
     "name": "Hillcrest Lodge",
     "domain": "hillcrest-lodge.edan.io",
     "website": "http://hillcrest-lodge.edan.io/",
-    "status": "pending"
+    "status": "skip_govt_or_builder",
+    "reason": "Govt/non-profit/website-builder domain: hillcrest-lodge.edan.io"
   },
   {
     "business_id": "0x88dd08cdc09ff221:0xc9e00bf909eac83a",
@@ -822,21 +829,24 @@
     "name": "Lodgepole Campground",
     "domain": "nps.gov",
     "website": "http://www.nps.gov/seki/planyourvisit/lodgepole.htm",
-    "status": "pending"
+    "status": "skip_govt_or_builder",
+    "reason": "Govt/non-profit/website-builder domain: nps.gov"
   },
   {
     "business_id": "0x80bfe1d8f00d0bb9:0xe12d56b4cfd0676",
     "name": "Pear Lake Winter Hut",
     "domain": "sequoiaparksconservancy.org",
     "website": "https://sequoiaparksconservancy.org/adventure/pear-lake-winter-hut/",
-    "status": "pending"
+    "status": "skip_govt_or_builder",
+    "reason": "Govt/non-profit/website-builder domain: sequoiaparksconservancy.org"
   },
   {
     "business_id": "0x809571d0b62b724d:0x3f0c7859057e2bb1",
     "name": "Hume lake campground",
     "domain": "recreation.gov",
     "website": "https://www.recreation.gov/camping/campgrounds/232781",
-    "status": "pending"
+    "status": "skip_govt_or_builder",
+    "reason": "Govt/non-profit/website-builder domain: recreation.gov"
   },
   {
     "business_id": "0x8095716651dd1137:0x2782775c18426935",
@@ -881,7 +891,8 @@
     "name": "MGM Springfield",
     "domain": "mgmspringfield.mgmresorts.com",
     "website": "https://mgmspringfield.mgmresorts.com/",
-    "status": "pending"
+    "status": "skip_govt_or_builder",
+    "reason": "Govt/non-profit/website-builder domain: mgmspringfield.mgmresorts.com"
   },
   {
     "business_id": "0x89e673a94f941ac7:0x5b8ee303ebafb078",
@@ -1021,7 +1032,8 @@
     "name": "Sun Valley Resort",
     "domain": "sunvalley.com",
     "website": "https://www.sunvalley.com/about/",
-    "status": "pending"
+    "status": "skip_govt_or_builder",
+    "reason": "Govt/non-profit/website-builder domain: sunvalley.com"
   },
   {
     "business_id": "0x54a982b973cc9161:0x2ac63cc1505f7bd3",
@@ -3589,7 +3601,8 @@
     "name": "Ashburn Inn",
     "domain": "ishap8888.wixsite.com",
     "website": "https://ishap8888.wixsite.com/ashburninn",
-    "status": "pending"
+    "status": "skip_govt_or_builder",
+    "reason": "Govt/non-profit/website-builder domain: ishap8888.wixsite.com"
   },
   {
     "business_id": "0x88ff3ce5364b4285:0x807c66ed88e18dc4",
@@ -6090,7 +6103,8 @@
     "name": "Avenue Restaurant & Guest House",
     "domain": "avenue-saipan.wixsite.com",
     "website": "https://avenue-saipan.wixsite.com/avenuesaipan",
-    "status": "pending"
+    "status": "skip_govt_or_builder",
+    "reason": "Govt/non-profit/website-builder domain: avenue-saipan.wixsite.com"
   },
   {
     "business_id": "0x66d8b23bb5ed675f:0xc54fd8a58bd2bf2d",
@@ -7991,7 +8005,8 @@
     "name": "District hotel",
     "domain": "dcembassyinn.wixsite.com",
     "website": "https://dcembassyinn.wixsite.com/district",
-    "status": "pending"
+    "status": "skip_govt_or_builder",
+    "reason": "Govt/non-profit/website-builder domain: dcembassyinn.wixsite.com"
   },
   {
     "business_id": "0x89b7b792da80ab6f:0xad2f8e996b2774bf",

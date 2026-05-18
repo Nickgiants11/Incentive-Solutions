@@ -1,0 +1,394 @@
+[
+  {
+    "business_id": "0x51325b3813a4294f:0x763f7fefa1b26a51",
+    "domain": "fairbanksinn.net",
+    "task_id": "mcp-task_0tf8ucjn7nM9Y6iKkZQ",
+    "outcome": "no_contacts"
+  },
+  {
+    "business_id": "0x51325b175649b1a9:0xccbf865fb4067860",
+    "domain": "extendedstayamerica.com",
+    "task_id": "mcp-task_0tf8ucoyYowgddzqoXA",
+    "outcome": "chain_corporate_pollution"
+  },
+  {
+    "business_id": "0x89b7ba8737cdc2a5:0xbe52c6329d110f58",
+    "domain": "mgmnationalharbor.mgmresorts.com",
+    "task_id": "mcp-task_0tf8ucodYzoQRVDT2Kf",
+    "outcome": "chain_corporate_pollution"
+  },
+  {
+    "business_id": "0x89b7e3e744d116a9:0xa87434c1ecc1bc43",
+    "domain": "livech.com",
+    "task_id": "mcp-task_0tf8ucsXF7x4cAXYsYJ",
+    "outcome": "no_contacts"
+  },
+  {
+    "business_id": "0x89c803467ab40cd3:0x309ef8bac75a365e",
+    "domain": "caesars.com",
+    "task_id": "mcp-task_0tf8ucsFgE6uo4nyYcN",
+    "outcome": "chain_corporate_pollution"
+  },
+  {
+    "business_id": "0x89c7b864d10cbab9:0xb01e4bb57d7c6733",
+    "domain": "hollywoodcasinoperryville.com",
+    "task_id": "mcp-task_0tf8ucwX4mozhwgxfwB",
+    "outcome": "no_contacts"
+  },
+  {
+    "business_id": "0x872c541d1e25a625:0x79ae5b044acb048d",
+    "domain": "zanegreyrv.com",
+    "task_id": "mcp-task_0tf8ucyigUgaNFPNEGX",
+    "outcome": "no_contacts"
+  },
+  {
+    "business_id": "0x862510d433295989:0x5e1b535646000a29",
+    "domain": "paragoncasinoresort.com",
+    "task_id": "mcp-task_0tf8ud14hXkwPtvDwk6",
+    "outcome": "good",
+    "contact_count": 7
+  },
+  {
+    "business_id": "0x89c83e4a7c01cee7:0x72b7d74e7dc06dac",
+    "domain": "adamah.org",
+    "task_id": "mcp-task_0tf8ud5bgMewB7gZWSW",
+    "outcome": "good",
+    "contact_count": 5
+  },
+  {
+    "business_id": "batch2",
+    "domain": "wellspringmanor.com",
+    "task_id": "mcp-task_0tf8uhyp6eYiDAFoPcA",
+    "outcome": "no_contacts"
+  },
+  {
+    "business_id": "batch2",
+    "domain": "hilohawaiian.com",
+    "task_id": "mcp-task_0tf8ui2X3sDATVjYBrz",
+    "outcome": "no_company"
+  },
+  {
+    "business_id": "batch2",
+    "domain": "207wellness.org",
+    "task_id": "mcp-task_0tf8ui4X2YUoRcEEec6",
+    "outcome": "no_company"
+  },
+  {
+    "business_id": "batch2",
+    "domain": "cliffcastlecasinohotel.com",
+    "task_id": "mcp-task_0tf8ui7GbcP3PpdPKvk",
+    "outcome": "no_contacts"
+  },
+  {
+    "business_id": "batch2",
+    "domain": "talkingstickresort.com",
+    "task_id": "mcp-task_0tf8ui9j7d3irNbJnpx",
+    "outcome": "good",
+    "contact_count": 9
+  },
+  {
+    "business_id": "batch2",
+    "domain": "twinarrows.com",
+    "task_id": "mcp-task_0tf8uibsaN9k8sFAeYw",
+    "outcome": "no_contacts"
+  },
+  {
+    "business_id": "batch2",
+    "domain": "wekopacasinoresort.com",
+    "task_id": "mcp-task_0tf8uid7jGCGpXVyu3i",
+    "outcome": "good",
+    "contact_count": 6
+  },
+  {
+    "business_id": "batch2",
+    "domain": "mazatzalcasino.com",
+    "task_id": "mcp-task_0tf8uigdeAJDZcZSUx4",
+    "outcome": "no_contacts"
+  },
+  {
+    "business_id": "batch2",
+    "domain": "peacockplacebnb.com",
+    "task_id": "mcp-task_0tf8uiiFa5ZGECVJb5P",
+    "outcome": "no_company"
+  },
+  {
+    "business_id": "batch2",
+    "domain": "sunriseinnga.com",
+    "task_id": "mcp-task_0tf8uikK8k6d3MJZ2oP",
+    "outcome": "no_company"
+  },
+  {
+    "business_id": "batch2",
+    "domain": "shelbymotorlodge.com",
+    "task_id": "mcp-task_0tf8uimoKw4RvmrUh98",
+    "outcome": "no_company"
+  },
+  {
+    "business_id": "batch2",
+    "domain": "copperwellretreat.com",
+    "task_id": "mcp-task_0tf8uio4ESCbQHW99vs",
+    "outcome": "good",
+    "contact_count": 1
+  },
+  {
+    "business_id": "batch2",
+    "domain": "royalkona.com",
+    "task_id": "mcp-task_0tf8uir5NCmTnX8YDC2",
+    "outcome": "good",
+    "contact_count": 1
+  },
+  {
+    "business_id": "batch2",
+    "domain": "waikoloabeachresort.com",
+    "task_id": "mcp-task_0tf8uitxfh2Zdnc9E5V",
+    "outcome": "no_contacts"
+  },
+  {
+    "business_id": "batch2",
+    "domain": "hamakuahotel.com",
+    "task_id": "mcp-task_0tf8uit8GfpNbuM5M2U",
+    "outcome": "no_company"
+  },
+  {
+    "domain": "thespaah.com",
+    "task_id": "mcp-task_0tf8vfjrAj6hHVf4BaR",
+    "outcome": "no_contacts"
+  },
+  {
+    "domain": "verdevalleyextendedstay.com",
+    "task_id": "mcp-task_0tf8vfnrdpejqw7XZCu",
+    "outcome": "good",
+    "contact_count": 1
+  },
+  {
+    "domain": "hawaiiislandresort.com",
+    "task_id": "mcp-task_0tf8vfnYs3Dy7GGdke2",
+    "outcome": "no_company"
+  },
+  {
+    "domain": "volcanoecoretreat.com",
+    "task_id": "mcp-task_0tf8vfrBS8SnYDNBkTq",
+    "outcome": "no_company"
+  },
+  {
+    "domain": "charlestonmilton.com",
+    "task_id": "mcp-task_0tf8vfuVEz2UXkPJMRJ",
+    "outcome": "no_company"
+  },
+  {
+    "domain": "homesteadde.com",
+    "task_id": "mcp-task_0tf8vfwD7aSqHqs2eRP",
+    "outcome": "no_contacts"
+  },
+  {
+    "domain": "southernwellnessmed.com",
+    "task_id": "mcp-task_0tf8vfy3gygAQGX7U68",
+    "outcome": "no_contacts"
+  },
+  {
+    "domain": "morethancolonics.com",
+    "task_id": "mcp-task_0tf8vg0C6K6U3c96qxw",
+    "outcome": "no_contacts"
+  },
+  {
+    "domain": "econoluxinn.com",
+    "task_id": "mcp-task_0tf8vg3Qi4kJD5Z9DnC",
+    "outcome": "no_company"
+  },
+  {
+    "domain": "thebellmoor.com",
+    "task_id": "mcp-task_0tf8vg4DTo9dSMWw3Mm",
+    "outcome": "good",
+    "contact_count": 1
+  },
+  {
+    "domain": "seminolebrightoncasino.com",
+    "task_id": "mcp-task_0tf8vg76fjFXsEQWh7C",
+    "outcome": "good",
+    "contact_count": 6
+  },
+  {
+    "domain": "istreethostel.com",
+    "task_id": "mcp-task_0tf8vgacQZ2xYK6Fovd",
+    "outcome": "no_company"
+  },
+  {
+    "domain": "mountainvalleylodge.com",
+    "task_id": "mcp-task_0tf8vgcrGuxbJKQFZiV",
+    "outcome": "no_company"
+  },
+  {
+    "domain": "tamaracksunvalley.com",
+    "task_id": "mcp-task_0tf8vghcWU7G8xjQJEM",
+    "outcome": "good",
+    "contact_count": 1
+  },
+  {
+    "domain": "classicmotelgeorgetownde.weebly.com",
+    "task_id": "mcp-task_0tf8vggZYTf3ZoZGhyB",
+    "outcome": "weebly_pollution"
+  },
+  {
+    "domain": "silvercreeksunvalley.com",
+    "task_id": "mcp-task_0tf8vk6b7cwUyJPnfoG",
+    "outcome": "no_contacts"
+  },
+  {
+    "domain": "theprairieinn.com",
+    "task_id": "mcp-task_0tf8vk83grv93upKn79",
+    "outcome": "no_contacts"
+  },
+  {
+    "domain": "prairiemeadows.com",
+    "task_id": "mcp-task_0tf8vkboHZRmDxTjqsK",
+    "outcome": "good",
+    "contact_count": 7
+  },
+  {
+    "domain": "meskwaki.com",
+    "task_id": "mcp-task_0tf8vkcppjKqnuinNsh",
+    "outcome": "good",
+    "contact_count": 6
+  },
+  {
+    "domain": "grandstayhospitality.com",
+    "task_id": "mcp-task_0tf8vkgnPA9fPtmjp9p",
+    "outcome": "good",
+    "contact_count": 4
+  },
+  {
+    "domain": "hunnewellscottages.com",
+    "task_id": "mcp-task_0tf8vkjgWwvJchfUpxy",
+    "outcome": "no_company"
+  },
+  {
+    "domain": "bluelakemotelfl.com",
+    "task_id": "mcp-task_0tf8vkkGXDsyaWudoUY",
+    "outcome": "no_company"
+  },
+  {
+    "domain": "frostproofmobilevillage.com",
+    "task_id": "mcp-task_0tf8vknB775hhTEer2B",
+    "outcome": "no_company"
+  },
+  {
+    "domain": "hickorylakeestates.com",
+    "task_id": "mcp-task_0tf8vknj9tZYT6GGidy",
+    "outcome": "no_contacts"
+  },
+  {
+    "domain": "lakemont-ridge.com",
+    "task_id": "mcp-task_0tf8vksHEMAMWmybPJ5",
+    "outcome": "no_company"
+  },
+  {
+    "domain": "grandcasinomn.com",
+    "task_id": "mcp-task_0tf8vkufwkhMT7TNnHx",
+    "outcome": "good",
+    "contact_count": 7
+  },
+  {
+    "domain": "soaringeaglecasino.com",
+    "task_id": "mcp-task_0tf8vkwyUdNvCB5JBru",
+    "outcome": "good",
+    "contact_count": 3
+  },
+  {
+    "domain": "budgetinnlakewales.xyz",
+    "task_id": "mcp-task_0tf8vkz6vp7JqKT6cna",
+    "outcome": "no_company"
+  },
+  {
+    "domain": "lakereedylodging.homestead.com",
+    "task_id": "ERROR_INVALID_INPUT",
+    "outcome": "error"
+  },
+  {
+    "domain": "hillcrest-lodge.edan.io",
+    "task_id": "mcp-task_0tf8vl17yUa2hy5Z5kE",
+    "outcome": "edan_pollution"
+  },
+  {
+    "domain": "thewellnessretreat.org",
+    "task_id": "mcp-task_0tf8vn4oRRgg5HfABjj",
+    "outcome": "no_company"
+  },
+  {
+    "domain": "visitsequoia.com",
+    "task_id": "mcp-task_0tf8vn45S7RH25oPKu9",
+    "outcome": "wrong_company_pollution"
+  },
+  {
+    "domain": "mslodge.com",
+    "task_id": "mcp-task_0tf8vn6u5jZvUqBNBTB",
+    "outcome": "good",
+    "contact_count": 1
+  },
+  {
+    "domain": "thesequoiahighsierracamp.com",
+    "task_id": "mcp-task_0tf8vn8CEgKVPzK4vVm",
+    "outcome": "no_company"
+  },
+  {
+    "domain": "encorebostonharbor.com",
+    "task_id": "mcp-task_0tf8vn9nsaRGj6WaxSt",
+    "outcome": "good",
+    "contact_count": 8
+  },
+  {
+    "domain": "mohegansun.com",
+    "task_id": "mcp-task_0tf8vndzWpeJzKFUgSr",
+    "outcome": "good",
+    "contact_count": 20
+  },
+  {
+    "domain": "cooperslandingmo.com",
+    "task_id": "mcp-task_0tf8vndPDcN3ZZtTKVp",
+    "outcome": "no_company"
+  },
+  {
+    "domain": "eagle-suites.com",
+    "task_id": "mcp-task_0tf8vnhJewm4veep5N8",
+    "outcome": "wrong_company_pollution"
+  },
+  {
+    "domain": "hotelklaus.com",
+    "task_id": "mcp-task_0tf8vnigutS8gxREhwe",
+    "outcome": "no_company"
+  },
+  {
+    "domain": "qualityinnlafayette.com",
+    "task_id": "mcp-task_0tf8vnkRUdkVGCUTpse",
+    "outcome": "weak",
+    "contact_count": 1,
+    "note": "Resolved but only 1 contact (NJ GM, may not be relevant)"
+  },
+  {
+    "domain": "bwlafayetteinn.com",
+    "task_id": "mcp-task_0tf8vnnGYg2EKJyFUeJ",
+    "outcome": "wrong_company_pollution"
+  },
+  {
+    "domain": "sequoia-kingscanyon.com",
+    "task_id": "mcp-task_0tf8vnqAmxPxwunC6cf",
+    "outcome": "no_contacts"
+  },
+  {
+    "domain": "stayapt.com",
+    "task_id": "mcp-task_0tf8vntb3W2gUz9Qk4b",
+    "outcome": "good",
+    "contact_count": 20,
+    "note": "Chain-level but useful"
+  },
+  {
+    "domain": "oyorooms.com",
+    "task_id": "mcp-task_0tf8vnwtCV5ZVAFSmyf",
+    "outcome": "chain_corporate_pollution",
+    "note": "OYO India corporate"
+  },
+  {
+    "domain": "lafayette.boardwalksuites.com",
+    "task_id": "mcp-task_0tf8vnvEVy8wRxBurW2",
+    "outcome": "no_company"
+  }
+]
